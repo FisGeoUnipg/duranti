@@ -51,6 +51,14 @@ date: '2026-09-30'
 
 [Fotodiodo](laboratorio_26-27/_slides/FotodiodoLED.pdf)
 
+###### Esperienza 3: "Fotodiodo e misura di g"
+
+[Esperienza 3: "Fotodiodo e misura di g"](laboratorio_26-27/_slides/Esp3_Fotodiodo.pdf)
+
+###### Elettronica Digitale
+
+[Elettronica Digitale](laboratorio_26-27/_slides/ElettronicaDigitale.pdf)
+
 ---
 
 ## Navigation
