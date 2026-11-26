@@ -59,6 +59,10 @@ date: '2026-09-30'
 
 [Elettronica Digitale](laboratorio_26-27/_slides/ElettronicaDigitale.pdf)
 
+###### FPGA + Esperienza 4
+
+[FPGA + Esperienza 4](laboratorio_26-27/_slides/FPGA.pdf)
+
 ---
 
 ## Navigation
