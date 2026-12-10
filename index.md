@@ -208,14 +208,7 @@ Identificazione di elettroni e positroni con il rivelatore AMS-02 a bordo della 
 | ##### La materia Oscura | ##### Oltre i confini \| Spazio | ##### Dark Matter Day \| Alla ricerca della Materia Oscura |
 |  |  |  |
 
-  ![Profile picture](http://localhost:8888/grav/user/plugins/aboutme/assets/avatars/pict1245.gif "Matteo Duranti")#### [Matteo Duranti](http://localhost:8888/grav)
-
-### PhD in Particle Physics - Istituto Nazionale Fisica Nucleare, Sez. Perugia
-
-***A revolution is not a dinner party, or writing an essay, or painting a picture, or doing embroidery; it cannot be so refined, so leisurely and gentle, so temperate, kind, courteous, restrained and magnanimous. A revolution is an insurrection, an act of violence...***
-**Mao Zedong**
-
- [](mailto:matteo.duranti@infn.it ""INFN"") [](mailto:matteo.duranti@unipg.it ""UniPG"") [](mailto:matteo.duranti@cern.ch ""CERN"") [](mailto:bozzo1983@gmail.com ""Gmail"") [](https://twitter.com/bozzochet ""Twitter"") [](https://github.com/bozzochet ""GitHub"") [](https://www.linkedin.com/in/matteo-duranti-39a6074b ""LinkedIn"") [](https://www.instagram.com/bozzo.ne ""Instagram"")
+ {% include 'partials/aboutme.html.twig' %}
 
 ---
 

@@ -63,6 +63,62 @@ date: '2026-09-30'
 
 [FPGA + Esperienza 4](laboratorio_26-27/_slides/FPGA.pdf)
 
+###### Analisi segnali
+
+[Analisi segnali](laboratorio_26-27/_slides/Analisi_Segnali.pdf)
+
+###### Esperienza 5: "Moises"
+
+[Esperienza 5: "Moises"](laboratorio_26-27/_slides/Esp5_Moises.pdf)
+
+###### Esp. 5: data1.txt
+
+[Esp. 5: data1.txt](laboratorio_26-27/_slides/data1.txt)
+
+###### Esp. 5: data2.txt
+
+[Esp. 5: data2.txt](laboratorio_26-27/_slides/data2.txt)
+
+###### Esp. 5: data3.txt
+
+[Esp. 5: data3.txt](laboratorio_26-27/_slides/data3.txt)
+
+###### Esp. 5: diapason.wav
+
+[Esp. 5: diapason.wav](laboratorio_26-27/_slides/diapason.wav)
+
+###### Esp. 5: pulita\_semplice.wav
+
+[Esp. 5: pulita\_semplice.wav](laboratorio_26-27/_slides/pulita_semplice.wav)
+
+###### Esp. 5: pulita\_media.wav
+
+[Esp. 5: pulita\_media.wav](laboratorio_26-27/_slides/pulita_media.wav)
+
+###### Esp. 5: pulita\_difficile.wav
+
+[Esp. 5: pulita\_difficile.wav](laboratorio_26-27/_slides/pulita_difficile.wav)
+
+###### Esp. 5: pulita\_pezzo.wav
+
+[Esp. 5: pulita\_pezzo.wav](laboratorio_26-27/_slides/pulita_pezzo.wav)
+
+###### Esp. 5: distorta.wav
+
+[Esp. 5: distorta.wav](laboratorio_26-27/_slides/distorta.wav)
+
+###### Esp. 5: distorta\_pezzo.wav
+
+[Esp. 5: distorta\_pezzo.wav](laboratorio_26-27/_slides/distorta_pezzo.wav)
+
+###### Esp. 5: primo.wav
+
+[Esp. 5: primo.wav](laboratorio_26-27/_slides/primo.wav)
+
+###### Esp. 5: secondo.wav
+
+[Esp. 5: secondo.wav](laboratorio_26-27/_slides/secondo.wav)
+
 ---
 
 ## Navigation

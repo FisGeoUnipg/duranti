@@ -84,15 +84,15 @@ window.cookieconsent.initialise({
 
                         <nav class="dropmenu animated">
                                     <ul class="navigation">
-                                <li><a class="" href="index.html#top">Top</a></li>
-                                <li><a class="" href="index.html#research">Research</a></li>
-                                <li><a class="" href="index.html#teaching">Teaching</a></li>
-                                <li><a class="" href="index.html#phd-theses">PhdTheses</a></li>
-                                <li><a class="" href="index.html#master-theses">MasterTheses</a></li>
-                                <li><a class="" href="index.html#bachelor-theses">BachelorTheses</a></li>
-                                <li><a class="" href="index.html#outreach">Outreach</a></li>
-                                <li><a class="" href="index.html#contacts">Contacts</a></li>
-                        </ul>
+                                                    <li><a class="" href="index.html#top">Top</a></li>
+                                                                <li><a class="" href="index.html#research">Research</a></li>
+                                                                <li><a class="" href="index.html#teaching">Teaching</a></li>
+                                                                <li><a class="" href="index.html#phd-theses">PhdTheses</a></li>
+                                                                <li><a class="" href="index.html#master-theses">MasterTheses</a></li>
+                                                                <li><a class="" href="index.html#bachelor-theses">BachelorTheses</a></li>
+                                                                <li><a class="" href="index.html#outreach">Outreach</a></li>
+                                                                <li><a class="" href="index.html#contacts">Contacts</a></li>
+                                    </ul>
                             </nav>
 
                         
@@ -687,34 +687,17 @@ this is if aboutme is not working
 <div style="text-align: left">
 <h3>
     <ul>
-        <li> <a href="mailto:ma&#116;&#116;&#101;o.d&#117;&#114;an&#116;i&#64;p&#103;.i&#110;&#102;&#110;&#46;&#105;&#116;"><i class="fa fa-envelope-o" aria-hidden="true"></i> INFN</a></li>
-        <li><a href="mailto:&#109;&#97;t&#116;&#101;o&#46;&#100;&#117;r&#97;n&#116;&#105;&#64;&#99;&#101;rn&#46;ch"><i class="fa fa-envelope-o" aria-hidden="true"></i> CERN</a></li>
-        <li><a href="mailto:m&#97;&#116;&#116;eo.&#100;&#117;r&#97;&#110;ti&#64;&#117;n&#105;p&#103;&#46;i&#116;"><i class="fa fa-envelope-o" aria-hidden="true"></i> UniPG</a></li>
-        <li><a href="mailto:b&#111;&#122;z&#111;&#49;&#57;8&#51;&#64;&#103;&#109;&#97;il&#46;com"><i class="fa fa-envelope-o" aria-hidden="true"></i> Private or big attachments</a></li>
+        <li> <a href="mailto:{{'matteo.duranti@pg.infn.it'|safe_email}}"><i class="fa fa-envelope-o" aria-hidden="true"></i> INFN</a></li>
+        <li><a href="mailto:{{'matteo.duranti@cern.ch'|safe_email}}"><i class="fa fa-envelope-o" aria-hidden="true"></i> CERN</a></li>
+        <li><a href="mailto:{{'matteo.duranti@unipg.it'|safe_email}}"><i class="fa fa-envelope-o" aria-hidden="true"></i> UniPG</a></li>
+        <li><a href="mailto:{{'bozzo1983@gmail.com'|safe_email}}"><i class="fa fa-envelope-o" aria-hidden="true"></i> Private or big attachments</a></li>
         <li><a href="https://www.facebook.com/matteo.duranti"><i class="fa fa-facebook-square" aria-hidden="true"></i> matteo.duranti</a></li>
         <li><a href="https://twitter.com/bozzochet"><i class="fa fa-twitter-square" aria-hidden="true"></i> bozzochet</a></li>
     </ul>
 </h3>
 </div>
 -->
-<div class="about-me h-card">
-
-      <img src="user/plugins/aboutme/assets/avatars/pict1245.gif" title="Matteo Duranti" alt="Profile picture" class="u-photo" />
-  <h4><a href="http://localhost:8888/grav" class="p-name u-url">Matteo Duranti</a></h4>
-  <h3>PhD in Particle Physics - Istituto Nazionale Fisica Nucleare, Sez. Perugia</h3>  <div class="p-note"><p><strong><em>A revolution is not a dinner party, or writing an essay, or painting a picture, or doing embroidery; it cannot be so refined, so leisurely and gentle, so temperate, kind, courteous, restrained and magnanimous. A revolution is an insurrection, an act of violence...</em></strong><br />
-<strong>Mao Zedong</strong></p></div>
-    <div class="social-pages">
-            <a href="mailto:matteo.duranti@infn.it" title=&quot;INFN&quot; target="_blank" rel="me" class="u-url"><i class="fa fa-2x fa-envelope"></i></a>
-                <a href="mailto:matteo.duranti@unipg.it" title=&quot;UniPG&quot; target="_blank" rel="me" class="u-url"><i class="fa fa-2x fa-university"></i></a>
-                <a href="mailto:matteo.duranti@cern.ch" title=&quot;CERN&quot; target="_blank" rel="me" class="u-url"><i class="fa fa-2x fa-bar-chart-o"></i></a>
-                <a href="mailto:bozzo1983@gmail.com" title=&quot;Gmail&quot; target="_blank" rel="me" class="u-url"><i class="fa fa-2x fa-google"></i></a>
-                        <a href="https://twitter.com/bozzochet" title=&quot;Twitter&quot; target="_blank" rel="me" class="u-url"><i class="fab fa-2x fa-twitter"></i></a>
-                <a href="https://github.com/bozzochet" title=&quot;GitHub&quot; target="_blank" rel="me" class="u-url"><i class="fab fa-2x fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/matteo-duranti-39a6074b" title=&quot;LinkedIn&quot; target="_blank" rel="me" class="u-url"><i class="fab fa-2x fa-linkedin"></i></a>
-                <a href="https://www.instagram.com/bozzo.ne" title=&quot;Instagram&quot; target="_blank" rel="me" class="u-url"><i class="fab fa-2x fa-instagram"></i></a>
-          </div>
-  </div>
-
+{% include 'partials/aboutme.html.twig' %}
     </section>
         </section>
             </section>
